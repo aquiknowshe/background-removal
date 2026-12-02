@@ -27,7 +27,7 @@ export function Header({
         <div>
           <div className="flex items-center gap-2">
             <span className="text-sm font-semibold tracking-tight text-white">
-              ClearCut Studio
+              Dissolve My Background Studio
             </span>
             <span className="hidden rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[10px] font-medium text-emerald-300 sm:inline-flex items-center gap-1">
               <Lock className="h-2.5 w-2.5" />

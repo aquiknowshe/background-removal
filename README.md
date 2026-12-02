@@ -1,4 +1,4 @@
-# ClearCut Studio — Free AI Background Remover
+# Dissolve My Background Studio — Free AI Background Remover
 
 A fast, 100% free, privacy-first AI background removal web studio. All AI segmentation runs directly inside the user's browser via WebGPU / WebAssembly (`@imgly/background-removal` + `onnxruntime-web`) — no backend server, no API keys, no usage limits, and photos never leave the user's device.
 

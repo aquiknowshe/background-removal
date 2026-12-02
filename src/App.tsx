@@ -52,7 +52,7 @@ function canvasToBlob(
 function makeDownloadFilename(originalName: string, format: ExportFormat): string {
   const base = originalName.replace(/\.[^.]+$/, '') || 'cutout';
   const ext = format === 'image/png' ? 'png' : format === 'image/webp' ? 'webp' : 'jpg';
-  return `${base}-clearcut.${ext}`;
+  return `${base}-dissolved.${ext}`;
 }
 
 export default function App() {
